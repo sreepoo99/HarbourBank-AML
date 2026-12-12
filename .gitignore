@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# AML source data - do not commit customer data
+data/raw/*
+!data/raw/.gitkeep
+
+data/processed/*
+data/manifests/*
+
+# Local databases and indexes
+database/*.db
+database/*.sqlite
+knowledge/index/
+
+# Reports and temporary outputs
+reports/*
+evaluation/reports/*
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
