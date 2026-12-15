@@ -1,0 +1,38 @@
+{
+    "file_name": "sanctions_pep_list.csv",
+    "row_count": 250,
+    "column_count": 6,
+    "columns": [
+        "entry_id",
+        "name",
+        "aliases",
+        "dob",
+        "country",
+        "list_type"
+    ],
+    "data_types": {
+        "entry_id": "str",
+        "name": "str",
+        "aliases": "str",
+        "dob": "str",
+        "country": "str",
+        "list_type": "str"
+    },
+    "null_counts": {
+        "entry_id": 0,
+        "name": 0,
+        "aliases": 164,
+        "dob": 0,
+        "country": 0,
+        "list_type": 0
+    },
+    "duplicate_rows": 0,
+    "unique_counts": {
+        "entry_id": 250,
+        "name": 236,
+        "aliases": 81,
+        "dob": 248,
+        "country": 11,
+        "list_type": 2
+    }
+}

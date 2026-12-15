@@ -1,0 +1,34 @@
+{
+    "file_name": "counterparties.csv",
+    "row_count": 1000,
+    "column_count": 5,
+    "columns": [
+        "counterparty_id",
+        "name",
+        "country",
+        "type",
+        "is_high_risk_jurisdiction"
+    ],
+    "data_types": {
+        "counterparty_id": "str",
+        "name": "str",
+        "country": "str",
+        "type": "str",
+        "is_high_risk_jurisdiction": "bool"
+    },
+    "null_counts": {
+        "counterparty_id": 0,
+        "name": 0,
+        "country": 0,
+        "type": 0,
+        "is_high_risk_jurisdiction": 0
+    },
+    "duplicate_rows": 0,
+    "unique_counts": {
+        "counterparty_id": 1000,
+        "name": 495,
+        "country": 23,
+        "type": 8,
+        "is_high_risk_jurisdiction": 2
+    }
+}

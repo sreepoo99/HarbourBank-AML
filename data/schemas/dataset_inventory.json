@@ -1,0 +1,542 @@
+[
+    {
+        "file_name": "accounts.csv",
+        "row_count": 8014,
+        "column_count": 6,
+        "columns": [
+            "account_id",
+            "customer_id",
+            "product",
+            "open_date",
+            "status",
+            "dormant_since"
+        ],
+        "data_types": {
+            "account_id": "str",
+            "customer_id": "str",
+            "product": "str",
+            "open_date": "str",
+            "status": "str",
+            "dormant_since": "str"
+        },
+        "null_counts": {
+            "account_id": 0,
+            "customer_id": 0,
+            "product": 0,
+            "open_date": 0,
+            "status": 0,
+            "dormant_since": 7726
+        },
+        "duplicate_rows": 0,
+        "unique_counts": {
+            "account_id": 8014,
+            "customer_id": 5000,
+            "product": 4,
+            "open_date": 4136,
+            "status": 3,
+            "dormant_since": 225
+        }
+    },
+    {
+        "file_name": "adverse_media.csv",
+        "row_count": 150,
+        "column_count": 6,
+        "columns": [
+            "article_id",
+            "date",
+            "headline",
+            "body",
+            "entities",
+            "source"
+        ],
+        "data_types": {
+            "article_id": "str",
+            "date": "str",
+            "headline": "str",
+            "body": "str",
+            "entities": "str",
+            "source": "str"
+        },
+        "null_counts": {
+            "article_id": 0,
+            "date": 0,
+            "headline": 0,
+            "body": 0,
+            "entities": 0,
+            "source": 0
+        },
+        "duplicate_rows": 0,
+        "unique_counts": {
+            "article_id": 150,
+            "date": 131,
+            "headline": 113,
+            "body": 142,
+            "entities": 142,
+            "source": 3
+        }
+    },
+    {
+        "file_name": "aml_alerts.csv",
+        "row_count": 450,
+        "column_count": 8,
+        "columns": [
+            "alert_id",
+            "customer_id",
+            "account_id",
+            "rule_id",
+            "score",
+            "triggered_ts",
+            "status",
+            "region"
+        ],
+        "data_types": {
+            "alert_id": "str",
+            "customer_id": "str",
+            "account_id": "str",
+            "rule_id": "str",
+            "score": "float64",
+            "triggered_ts": "str",
+            "status": "str",
+            "region": "str"
+        },
+        "null_counts": {
+            "alert_id": 0,
+            "customer_id": 0,
+            "account_id": 0,
+            "rule_id": 0,
+            "score": 0,
+            "triggered_ts": 0,
+            "status": 0,
+            "region": 0
+        },
+        "duplicate_rows": 0,
+        "unique_counts": {
+            "alert_id": 450,
+            "customer_id": 443,
+            "account_id": 450,
+            "rule_id": 4,
+            "score": 68,
+            "triggered_ts": 408,
+            "status": 2,
+            "region": 2
+        }
+    },
+    {
+        "file_name": "aml_alerts_historic.csv",
+        "row_count": 1000,
+        "column_count": 8,
+        "columns": [
+            "alert_id",
+            "customer_id",
+            "account_id",
+            "rule_id",
+            "score",
+            "triggered_ts",
+            "status",
+            "region"
+        ],
+        "data_types": {
+            "alert_id": "str",
+            "customer_id": "str",
+            "account_id": "str",
+            "rule_id": "str",
+            "score": "float64",
+            "triggered_ts": "str",
+            "status": "str",
+            "region": "str"
+        },
+        "null_counts": {
+            "alert_id": 0,
+            "customer_id": 0,
+            "account_id": 0,
+            "rule_id": 0,
+            "score": 0,
+            "triggered_ts": 0,
+            "status": 0,
+            "region": 0
+        },
+        "duplicate_rows": 0,
+        "unique_counts": {
+            "alert_id": 1000,
+            "customer_id": 905,
+            "account_id": 905,
+            "rule_id": 4,
+            "score": 73,
+            "triggered_ts": 963,
+            "status": 1,
+            "region": 2
+        }
+    },
+    {
+        "file_name": "case_history.csv",
+        "row_count": 1000,
+        "column_count": 10,
+        "columns": [
+            "case_id",
+            "alert_id",
+            "customer_id",
+            "region",
+            "rule_id",
+            "disposition",
+            "rationale",
+            "case_summary",
+            "investigator_id",
+            "closed_ts"
+        ],
+        "data_types": {
+            "case_id": "str",
+            "alert_id": "str",
+            "customer_id": "str",
+            "region": "str",
+            "rule_id": "str",
+            "disposition": "str",
+            "rationale": "str",
+            "case_summary": "str",
+            "investigator_id": "str",
+            "closed_ts": "str"
+        },
+        "null_counts": {
+            "case_id": 0,
+            "alert_id": 0,
+            "customer_id": 0,
+            "region": 0,
+            "rule_id": 0,
+            "disposition": 0,
+            "rationale": 0,
+            "case_summary": 0,
+            "investigator_id": 0,
+            "closed_ts": 0
+        },
+        "duplicate_rows": 0,
+        "unique_counts": {
+            "case_id": 1000,
+            "alert_id": 1000,
+            "customer_id": 905,
+            "region": 2,
+            "rule_id": 4,
+            "disposition": 3,
+            "rationale": 9,
+            "case_summary": 245,
+            "investigator_id": 16,
+            "closed_ts": 1000
+        }
+    },
+    {
+        "file_name": "counterparties.csv",
+        "row_count": 1000,
+        "column_count": 5,
+        "columns": [
+            "counterparty_id",
+            "name",
+            "country",
+            "type",
+            "is_high_risk_jurisdiction"
+        ],
+        "data_types": {
+            "counterparty_id": "str",
+            "name": "str",
+            "country": "str",
+            "type": "str",
+            "is_high_risk_jurisdiction": "bool"
+        },
+        "null_counts": {
+            "counterparty_id": 0,
+            "name": 0,
+            "country": 0,
+            "type": 0,
+            "is_high_risk_jurisdiction": 0
+        },
+        "duplicate_rows": 0,
+        "unique_counts": {
+            "counterparty_id": 1000,
+            "name": 495,
+            "country": 23,
+            "type": 8,
+            "is_high_risk_jurisdiction": 2
+        }
+    },
+    {
+        "file_name": "customers_kyc.csv",
+        "row_count": 5000,
+        "column_count": 10,
+        "columns": [
+            "customer_id",
+            "name",
+            "dob",
+            "address",
+            "nationality",
+            "occupation",
+            "risk_rating",
+            "pep_flag",
+            "region",
+            "kyc_review_date"
+        ],
+        "data_types": {
+            "customer_id": "str",
+            "name": "str",
+            "dob": "str",
+            "address": "str",
+            "nationality": "str",
+            "occupation": "str",
+            "risk_rating": "str",
+            "pep_flag": "bool",
+            "region": "str",
+            "kyc_review_date": "str"
+        },
+        "null_counts": {
+            "customer_id": 0,
+            "name": 0,
+            "dob": 0,
+            "address": 0,
+            "nationality": 0,
+            "occupation": 0,
+            "risk_rating": 0,
+            "pep_flag": 0,
+            "region": 0,
+            "kyc_review_date": 0
+        },
+        "duplicate_rows": 0,
+        "unique_counts": {
+            "customer_id": 5000,
+            "name": 5000,
+            "dob": 4545,
+            "address": 4523,
+            "nationality": 12,
+            "occupation": 24,
+            "risk_rating": 3,
+            "pep_flag": 2,
+            "region": 2,
+            "kyc_review_date": 1050
+        }
+    },
+    {
+        "file_name": "customers_kyc_cdc.csv",
+        "row_count": 5250,
+        "column_count": 13,
+        "columns": [
+            "customer_id",
+            "name",
+            "dob",
+            "address",
+            "nationality",
+            "occupation",
+            "risk_rating",
+            "pep_flag",
+            "region",
+            "kyc_review_date",
+            "_op",
+            "_change_ts",
+            "_change_seq"
+        ],
+        "data_types": {
+            "customer_id": "str",
+            "name": "str",
+            "dob": "str",
+            "address": "str",
+            "nationality": "str",
+            "occupation": "str",
+            "risk_rating": "str",
+            "pep_flag": "bool",
+            "region": "str",
+            "kyc_review_date": "str",
+            "_op": "str",
+            "_change_ts": "str",
+            "_change_seq": "int64"
+        },
+        "null_counts": {
+            "customer_id": 0,
+            "name": 0,
+            "dob": 0,
+            "address": 0,
+            "nationality": 0,
+            "occupation": 0,
+            "risk_rating": 0,
+            "pep_flag": 0,
+            "region": 0,
+            "kyc_review_date": 0,
+            "_op": 0,
+            "_change_ts": 0,
+            "_change_seq": 0
+        },
+        "duplicate_rows": 0,
+        "unique_counts": {
+            "customer_id": 5000,
+            "name": 5000,
+            "dob": 4545,
+            "address": 4523,
+            "nationality": 12,
+            "occupation": 24,
+            "risk_rating": 3,
+            "pep_flag": 2,
+            "region": 2,
+            "kyc_review_date": 1051,
+            "_op": 2,
+            "_change_ts": 5011,
+            "_change_seq": 5250
+        }
+    },
+    {
+        "file_name": "documents.csv",
+        "row_count": 40,
+        "column_count": 9,
+        "columns": [
+            "doc_id",
+            "title",
+            "doc_type",
+            "region",
+            "rule_id",
+            "typology",
+            "effective_date",
+            "access_level",
+            "content"
+        ],
+        "data_types": {
+            "doc_id": "str",
+            "title": "str",
+            "doc_type": "str",
+            "region": "str",
+            "rule_id": "str",
+            "typology": "str",
+            "effective_date": "str",
+            "access_level": "str",
+            "content": "str"
+        },
+        "null_counts": {
+            "doc_id": 0,
+            "title": 0,
+            "doc_type": 0,
+            "region": 0,
+            "rule_id": 36,
+            "typology": 32,
+            "effective_date": 0,
+            "access_level": 0,
+            "content": 0
+        },
+        "duplicate_rows": 0,
+        "unique_counts": {
+            "doc_id": 40,
+            "title": 40,
+            "doc_type": 26,
+            "region": 3,
+            "rule_id": 4,
+            "typology": 8,
+            "effective_date": 2,
+            "access_level": 3,
+            "content": 40
+        }
+    },
+    {
+        "file_name": "investigators.csv",
+        "row_count": 17,
+        "column_count": 4,
+        "columns": [
+            "investigator_id",
+            "name",
+            "level",
+            "region"
+        ],
+        "data_types": {
+            "investigator_id": "str",
+            "name": "str",
+            "level": "str",
+            "region": "str"
+        },
+        "null_counts": {
+            "investigator_id": 0,
+            "name": 0,
+            "level": 0,
+            "region": 0
+        },
+        "duplicate_rows": 0,
+        "unique_counts": {
+            "investigator_id": 17,
+            "name": 17,
+            "level": 3,
+            "region": 3
+        }
+    },
+    {
+        "file_name": "sanctions_pep_list.csv",
+        "row_count": 250,
+        "column_count": 6,
+        "columns": [
+            "entry_id",
+            "name",
+            "aliases",
+            "dob",
+            "country",
+            "list_type"
+        ],
+        "data_types": {
+            "entry_id": "str",
+            "name": "str",
+            "aliases": "str",
+            "dob": "str",
+            "country": "str",
+            "list_type": "str"
+        },
+        "null_counts": {
+            "entry_id": 0,
+            "name": 0,
+            "aliases": 164,
+            "dob": 0,
+            "country": 0,
+            "list_type": 0
+        },
+        "duplicate_rows": 0,
+        "unique_counts": {
+            "entry_id": 250,
+            "name": 236,
+            "aliases": 81,
+            "dob": 248,
+            "country": 11,
+            "list_type": 2
+        }
+    },
+    {
+        "file_name": "transactions.csv",
+        "row_count": 250000,
+        "column_count": 8,
+        "columns": [
+            "txn_id",
+            "account_id",
+            "ts",
+            "amount_eur",
+            "direction",
+            "channel",
+            "counterparty_id",
+            "country"
+        ],
+        "data_types": {
+            "txn_id": "str",
+            "account_id": "str",
+            "ts": "str",
+            "amount_eur": "float64",
+            "direction": "str",
+            "channel": "str",
+            "counterparty_id": "str",
+            "country": "str"
+        },
+        "null_counts": {
+            "txn_id": 0,
+            "account_id": 0,
+            "ts": 0,
+            "amount_eur": 0,
+            "direction": 0,
+            "channel": 0,
+            "counterparty_id": 52480,
+            "country": 0
+        },
+        "duplicate_rows": 0,
+        "unique_counts": {
+            "txn_id": 250000,
+            "account_id": 7676,
+            "ts": 242159,
+            "amount_eur": 78428,
+            "direction": 2,
+            "channel": 9,
+            "counterparty_id": 971,
+            "country": 23
+        }
+    }
+]

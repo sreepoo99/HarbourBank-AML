@@ -1,0 +1,46 @@
+{
+    "file_name": "transactions.csv",
+    "row_count": 250000,
+    "column_count": 8,
+    "columns": [
+        "txn_id",
+        "account_id",
+        "ts",
+        "amount_eur",
+        "direction",
+        "channel",
+        "counterparty_id",
+        "country"
+    ],
+    "data_types": {
+        "txn_id": "str",
+        "account_id": "str",
+        "ts": "str",
+        "amount_eur": "float64",
+        "direction": "str",
+        "channel": "str",
+        "counterparty_id": "str",
+        "country": "str"
+    },
+    "null_counts": {
+        "txn_id": 0,
+        "account_id": 0,
+        "ts": 0,
+        "amount_eur": 0,
+        "direction": 0,
+        "channel": 0,
+        "counterparty_id": 52480,
+        "country": 0
+    },
+    "duplicate_rows": 0,
+    "unique_counts": {
+        "txn_id": 250000,
+        "account_id": 7676,
+        "ts": 242159,
+        "amount_eur": 78428,
+        "direction": 2,
+        "channel": 9,
+        "counterparty_id": 971,
+        "country": 23
+    }
+}

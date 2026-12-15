@@ -1,0 +1,30 @@
+{
+    "file_name": "investigators.csv",
+    "row_count": 17,
+    "column_count": 4,
+    "columns": [
+        "investigator_id",
+        "name",
+        "level",
+        "region"
+    ],
+    "data_types": {
+        "investigator_id": "str",
+        "name": "str",
+        "level": "str",
+        "region": "str"
+    },
+    "null_counts": {
+        "investigator_id": 0,
+        "name": 0,
+        "level": 0,
+        "region": 0
+    },
+    "duplicate_rows": 0,
+    "unique_counts": {
+        "investigator_id": 17,
+        "name": 17,
+        "level": 3,
+        "region": 3
+    }
+}

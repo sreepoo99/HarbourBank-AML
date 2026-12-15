@@ -1,0 +1,46 @@
+{
+    "file_name": "aml_alerts.csv",
+    "row_count": 450,
+    "column_count": 8,
+    "columns": [
+        "alert_id",
+        "customer_id",
+        "account_id",
+        "rule_id",
+        "score",
+        "triggered_ts",
+        "status",
+        "region"
+    ],
+    "data_types": {
+        "alert_id": "str",
+        "customer_id": "str",
+        "account_id": "str",
+        "rule_id": "str",
+        "score": "float64",
+        "triggered_ts": "str",
+        "status": "str",
+        "region": "str"
+    },
+    "null_counts": {
+        "alert_id": 0,
+        "customer_id": 0,
+        "account_id": 0,
+        "rule_id": 0,
+        "score": 0,
+        "triggered_ts": 0,
+        "status": 0,
+        "region": 0
+    },
+    "duplicate_rows": 0,
+    "unique_counts": {
+        "alert_id": 450,
+        "customer_id": 443,
+        "account_id": 450,
+        "rule_id": 4,
+        "score": 68,
+        "triggered_ts": 408,
+        "status": 2,
+        "region": 2
+    }
+}

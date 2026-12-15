@@ -1,0 +1,54 @@
+{
+    "file_name": "case_history.csv",
+    "row_count": 1000,
+    "column_count": 10,
+    "columns": [
+        "case_id",
+        "alert_id",
+        "customer_id",
+        "region",
+        "rule_id",
+        "disposition",
+        "rationale",
+        "case_summary",
+        "investigator_id",
+        "closed_ts"
+    ],
+    "data_types": {
+        "case_id": "str",
+        "alert_id": "str",
+        "customer_id": "str",
+        "region": "str",
+        "rule_id": "str",
+        "disposition": "str",
+        "rationale": "str",
+        "case_summary": "str",
+        "investigator_id": "str",
+        "closed_ts": "str"
+    },
+    "null_counts": {
+        "case_id": 0,
+        "alert_id": 0,
+        "customer_id": 0,
+        "region": 0,
+        "rule_id": 0,
+        "disposition": 0,
+        "rationale": 0,
+        "case_summary": 0,
+        "investigator_id": 0,
+        "closed_ts": 0
+    },
+    "duplicate_rows": 0,
+    "unique_counts": {
+        "case_id": 1000,
+        "alert_id": 1000,
+        "customer_id": 905,
+        "region": 2,
+        "rule_id": 4,
+        "disposition": 3,
+        "rationale": 9,
+        "case_summary": 245,
+        "investigator_id": 16,
+        "closed_ts": 1000
+    }
+}

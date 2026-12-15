@@ -1,0 +1,50 @@
+{
+    "file_name": "documents.csv",
+    "row_count": 40,
+    "column_count": 9,
+    "columns": [
+        "doc_id",
+        "title",
+        "doc_type",
+        "region",
+        "rule_id",
+        "typology",
+        "effective_date",
+        "access_level",
+        "content"
+    ],
+    "data_types": {
+        "doc_id": "str",
+        "title": "str",
+        "doc_type": "str",
+        "region": "str",
+        "rule_id": "str",
+        "typology": "str",
+        "effective_date": "str",
+        "access_level": "str",
+        "content": "str"
+    },
+    "null_counts": {
+        "doc_id": 0,
+        "title": 0,
+        "doc_type": 0,
+        "region": 0,
+        "rule_id": 36,
+        "typology": 32,
+        "effective_date": 0,
+        "access_level": 0,
+        "content": 0
+    },
+    "duplicate_rows": 0,
+    "unique_counts": {
+        "doc_id": 40,
+        "title": 40,
+        "doc_type": 26,
+        "region": 3,
+        "rule_id": 4,
+        "typology": 8,
+        "effective_date": 2,
+        "access_level": 3,
+        "content": 40
+    }
+}

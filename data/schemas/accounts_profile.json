@@ -1,0 +1,38 @@
+{
+    "file_name": "accounts.csv",
+    "row_count": 8014,
+    "column_count": 6,
+    "columns": [
+        "account_id",
+        "customer_id",
+        "product",
+        "open_date",
+        "status",
+        "dormant_since"
+    ],
+    "data_types": {
+        "account_id": "str",
+        "customer_id": "str",
+        "product": "str",
+        "open_date": "str",
+        "status": "str",
+        "dormant_since": "str"
+    },
+    "null_counts": {
+        "account_id": 0,
+        "customer_id": 0,
+        "product": 0,
+        "open_date": 0,
+        "status": 0,
+        "dormant_since": 7726
+    },
+    "duplicate_rows": 0,
+    "unique_counts": {
+        "account_id": 8014,
+        "customer_id": 5000,
+        "product": 4,
+        "open_date": 4136,
+        "status": 3,
+        "dormant_since": 225
+    }
+}
